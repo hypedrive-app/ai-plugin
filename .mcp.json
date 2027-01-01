@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "Hypedrive": { "type": "http", "url": "https://mcp.hypedrive.app/brand/mcp" }
+  }
+}
