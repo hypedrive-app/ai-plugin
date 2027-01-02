@@ -28,7 +28,7 @@ What it cannot do: approve tasks, pay creators, move money, delete campaigns or 
 What it sends: what Claude asks Hypedrive for, such as an id, a search or the rows of an order report you gave it, goes to
 Hypedrive's server and nowhere else. What Hypedrive answers, creators' names, posts and screenshots among it, comes
 into your chat. A screenshot can show a buyer's name or address. To stop it, disconnect Hypedrive in Claude, or in
-Hypedrive under Settings, Devices.
+Hypedrive under Settings, AI apps.
 
 It works for the one brand you choose and with what your role there allows, and you can connect it for reading
 only. You need a Hypedrive brand account.
